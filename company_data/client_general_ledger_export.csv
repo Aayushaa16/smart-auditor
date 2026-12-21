@@ -1,0 +1,4 @@
+JE Number,Post Date,GL Account,Account Description,Dept,DR,CR,Memo
+JE001,2025-01-05,1000,Cash,Finance,1500.0,0.0,Office supply purchase
+JE002,2025-01-06,6200,Office Supplies,Operations,0.0,1500.0,Office supply purchase
+JE003,2025-01-07,2000,Accounts Payable,Finance,0.0,0.0,AP payment
